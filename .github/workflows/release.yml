@@ -266,10 +266,14 @@ jobs:
           🤖 Generated with GitHub Actions"
 
           # Verify commit was created
-          if ! git log -1 --pretty=format:"%s" | grep -q "update index.md"; then
-            echo "Error: Commit was not created properly"
-            exit 1
-          fi
+          COMMIT_SUBJECT=$(git log -1 --pretty=format:"%s")
+          case "$COMMIT_SUBJECT" in
+            *"update index.md"*) ;;
+            *)
+              echo "Error: Commit was not created properly"
+              exit 1
+              ;;
+          esac
 
           git push origin gh-pages
 
