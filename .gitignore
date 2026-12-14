@@ -6,3 +6,6 @@ tmp/
 .temp-scripts/
 sbom.json
 *.tgz
+
+# Local Node version preference; Dependabot rejects its value
+.nvmrc
