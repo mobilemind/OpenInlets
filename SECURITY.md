@@ -56,17 +56,30 @@ The release workflow:
 
 ### Creating a Release
 
+`main` only accepts changes through pull requests, so bump the version there
+first:
+
 ```bash
-# Update version in package.json
-npm version patch  # or minor, or major
+# On a branch: update package.json without creating a tag
+npm version patch --no-git-tag-version  # or minor, or major
 
-# Push with tags (triggers release workflow)
-git push --follow-tags
-
-# Or manually create and push a signed tag
-git tag -s 4.3.1 -m "Release version 4.3.1"
-git push origin 4.3.1
+# After the pull request merges, tag the merged commit and push the tag
+git switch main && git pull --ff-only
+git tag -s 4.3.3 -m "Release version 4.3.3"
+git push origin 4.3.3
 ```
+
+Tag names have no `v` prefix. The release workflow ignores `v` tags.
+
+### Immutable Releases and Protected Tags
+
+- Published releases are immutable: assets cannot be added, replaced, or
+  removed, and the release tag cannot be reused, even if the release is
+  deleted. Release titles and notes remain editable.
+- Attach every asset while the release is still a draft. The release workflow
+  does this by passing the files to `gh release create`.
+- Version tags cannot be moved or deleted. To correct a bad release, publish a
+  new patch version.
 
 ## Release Verification
 
@@ -141,6 +154,7 @@ attacks:
   - Required status checks:
     - `Analyze (javascript)` - CodeQL security analysis
     - `build` - Build and test completion across Node.js versions
+    - `CodeQL` - Fails on new code scanning alerts
     - `Lint Code Base` - Code quality and style checks
 
 - **Require signed commits**
@@ -171,6 +185,10 @@ Additional security settings enabled:
 - **Secret scanning**: ✓ Enabled for detecting exposed credentials
 - **Push protection**: ✓ Prevents accidental secret commits
 - **Private vulnerability reporting**: ✓ Enabled via Security Advisories
+- **Immutable releases**: ✓ Enabled
+- **Tag ruleset**: ✓ Blocks moving or deleting version tags, with no bypass
+- **Actions pinning**: ✓ Actions must be pinned to full-length commit SHAs
+- **Actions token**: ✓ Read-only by default; Actions cannot approve pull requests
 
 ## Build Security Considerations
 
