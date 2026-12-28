@@ -449,7 +449,7 @@ repos I had; doesn't build yet
 [IsItOnAWS Blog Post]: https://aws.amazon.com/blogs/aws/is-it-on-aws-domain-identification-using-aws-lambda/
 [Kill sticky headers]: https://alisdair.mcdiarmid.org/kill-sticky-headers/
 [Neat URL]: https://github.com/Smile4ever/Neat-URL/
-[OpenInlets page]: http://mobilemind.github.io/OpenInlets/
+[OpenInlets page]: https://mobilemind.github.io/OpenInlets/
 [GoodReader URL Scheme]: http://www.goodreader.com/gr-man-howto.html#ghttp
 "GoodReader:How do I save a file from Safari to GoodReader?"
 [Textastic x-callback-url API]: https://www.textasticapp.com/v10/manual/integration_other_apps/x-callback-url.html#download-using-the-textastic-scheme
