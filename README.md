@@ -73,9 +73,6 @@ Focus app for iOS.
 + __[OpenInFirefox-Private] v1.1.3__: Open the current web page in private
 mode of the Firefox app for iOS.
 
-+ __[OpenInGoodReader] v1.5.3__: When viewing a PDF in Mobile Safari, open or
-download the same PDF in GoodReader.
-
 + __[OpenInOpera] v1.0.1__: Open the current web page in the Opera app on iOS.
 
 + __[OpenInOrion] v1.0.1__: Open the current web page in the Opera app on iOS.
@@ -141,7 +138,6 @@ followed link into a bookmark for JavaScript bookmarklet.
 + __Mobile Safari setup link__ -- [Setup OpenInFirefox-Private] v1.1.3
 + __Mobile Safari setup link__ -- [Setup OpenInOpera] v1.0.1
 + __Mobile Safari setup link__ -- [Setup OpenInOrion] v1.0.1
-+ __Mobile Safari setup link__ -- [Setup OpenInGoodReader] v1.5.3
 + __Mobile Safari setup link__ -- [Setup OpenInTextastic] v1.1.3
 + __Mobile Safari setup link__ -- [Setup OpenInWorkingCopy] v1.6.3
 + __Mobile Safari setup link__ -- [Setup OpenURLParam] v1.2.2
@@ -240,8 +236,6 @@ using a URL protocol scheme.
 + __OpenInFirefox-Focus__ - Uses the `firefox-focus://open-url?url=` scheme
   for the Firefox Focus app on iOS, with `&private=true` appended to the
   target url for private browsing.
-+ __OpenInGoodReader__ - Uses the `grhttp://` or `grhttps://` URL protocol
-  scheme for GoodReader. See [GoodReader URL Scheme][GoodReader URL Scheme].
 + __OpenInOpera__ - Uses the `touch-http://` or `touch-https://` scheme for the
   Opera app on iOS.
 + __OpenInOrion__ - Uses the `orion://open-url?url=` scheme for the Orion app
@@ -407,7 +401,6 @@ repos I had; doesn't build yet
 [OpenInFirefox-Private]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60firefox://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.3' "OpenInFirefox-Private"
 [OpenInOpera]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='touch-'+location.href;void'1.0.1' "OpenInOpera"
 [OpenInOrion]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='orion://open-url?url='+encodeURIComponent(location.href);void'1.0.1' "OpenInOrion"
-[OpenInGoodReader]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent)%26%26/%5C.pdf($%7C%5C?)/.test(location.href))location.href='gr'+location.href;void'1.5.3' "OpenInGoodReader"
 [OpenInTextastic]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=location.href.replace(/%5Ehttps?/,'textastic');void'1.1.3' "OpenInTextastic"
 [OpenInWorkingCopy]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent)%26%26('bitbucket.org'===location.host%7C%7C'github.com'===location.host))location.href=%60working-copy://show?remote=$%7BencodeURIComponent(location.href.split('/').slice(0,5).join('/'))%7D.git%60;void'1.6.3' "OpenInWorkingCopy"
 [OpenURLParam]: javascript:'use%20strict';(()=%3E%7Bconst%20t=new%20URL(document.location.href);if('https:'!==t.protocol%7C%7C13%3Et.search.length)return;const%20e=new%20URLSearchParams(t.search),n=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D.filter(t=%3Ee.has(t)).map(t=%3E%7Bconst%20n=e.get(t);return%20n?decodeURIComponent(n):''%7D).find(t=%3Et.match(/%5Ehttps:/));n%26%26window.location.replace(new%20URL(n))%7D)();void'1.2.2' "OpenURLParam"
@@ -429,7 +422,6 @@ repos I had; doesn't build yet
 [Setup OpenInFirefox]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='firefox://open-url?url='+encodeURIComponent(location.href);void'1.6.3' "Setup OpenInFirefox"
 [Setup OpenInFirefox-Focus]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60firefox-focus://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.3' "Setup OpenInFirefox-Focus"
 [Setup OpenInFirefox-Private]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60firefox://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.3' "Setup OpenInFirefox-Private"
-[Setup OpenInGoodReader]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent)%26%26/%5C.pdf($%7C%5C?)/.test(location.href))location.href='gr'+location.href;void'1.5.3' "Setup OpenInGoodReader"
 [Setup OpenInOpera]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='touch-'+location.href;void'1.0.1' "Setup OpenInOpera"
 [Setup OpenInOrion]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='orion://open-url?url='+encodeURIComponent(location.href);void'1.0.1' "Setup OpenInOrion"
 [Setup OpenInTextastic]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=location.href.replace(/%5Ehttps?/,'textastic');void'1.1.3' "Setup OpenInTextastic"
@@ -450,8 +442,6 @@ repos I had; doesn't build yet
 [Kill sticky headers]: https://alisdair.mcdiarmid.org/kill-sticky-headers/
 [Neat URL]: https://github.com/Smile4ever/Neat-URL/
 [OpenInlets page]: https://mobilemind.github.io/OpenInlets/
-[GoodReader URL Scheme]: http://www.goodreader.com/gr-man-howto.html#ghttp
-"GoodReader:How do I save a file from Safari to GoodReader?"
 [Textastic x-callback-url API]: https://www.textasticapp.com/v10/manual/integration_other_apps/x-callback-url.html#download-using-the-textastic-scheme
 "Download using the textastic:// scheme"
 [Text fragments]: https://developer.mozilla.org/en-US/docs/Web/Text_fragments

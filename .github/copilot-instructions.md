@@ -12,12 +12,12 @@ minified JavaScript bookmarklets.
 - **Target Runtime**: Browser bookmarklets (ES2020)
 - **Build Tools**: TypeScript compiler, Terser for minification, Node.js
   scripts
-- **Lines of Code**: 21 TypeScript source files in `src/`, 6 Node.js scripts
+- **Lines of Code**: 20 TypeScript source files in `src/`, 6 Node.js scripts
   in `scripts/`
 - **Node Version Required**: >=26.0 (strict requirement via
   `engineStrict: true`)
 - **npm Version Required**: >=11.13
-- **Primary Output**: 21 `.bookmarklet` files in `dist/` directory
+- **Primary Output**: 20 `.bookmarklet` files in `dist/` directory
 
 ## Critical Build Instructions
 
@@ -71,7 +71,7 @@ npm test
 
 This runs `npm run build && npm run verify-build`. The verification ensures:
 
-- All 21 bookmarklets were built
+- All 20 bookmarklets were built
 - Calculates total size
 - **Expected time**: 5-10 seconds
 
@@ -127,7 +127,7 @@ file with current bookmarklet code.
 
 ### Source Files
 
-- **`src/*.ts`** - 21 TypeScript bookmarklet source files (human-readable)
+- **`src/*.ts`** - 20 TypeScript bookmarklet source files (human-readable)
   - Each file is a self-contained bookmarklet implementation
   - Uses strict TypeScript configuration (see `tsconfig.json`)
   - Target: ES2020 for modern browser compatibility
@@ -143,7 +143,7 @@ file with current bookmarklet code.
 ### Build Artifacts
 
 - **`.temp/*.js`** - TypeScript compiler output (intermediate, gitignored)
-- **`dist/*.bookmarklet`** - Final bookmarklet files (21 files, committed to git)
+- **`dist/*.bookmarklet`** - Final bookmarklet files (20 files, committed to git)
 
 **CRITICAL**: Never examine or review the contents of `dist/*.bookmarklet`
 files. These are URL-encoded bookmarklets, not TypeScript or JavaScript. They
@@ -280,9 +280,9 @@ npm install -g cspell
 
 **Directories**:
 
-- `src/` - TypeScript bookmarklet source files (16 files)
+- `src/` - TypeScript bookmarklet source files (20 files)
 - `scripts/` - Node.js build scripts (5 files)
-- `dist/` - Built bookmarklet files (16 .bookmarklet files)
+- `dist/` - Built bookmarklet files (20 .bookmarklet files)
 - `.github/workflows/` - CI/CD workflows (5 files)
 - Root linter configs: `eslint.config.js`, `.markdownlint.json`, `.yamllint.yml`
 - `.github/actionlint.yaml` - GitHub Actions linting rules
