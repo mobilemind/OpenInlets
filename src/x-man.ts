@@ -10,8 +10,9 @@
     const agent: string = navigator.userAgent,
         containsOther: boolean = agent.includes('Chrome/') || agent.includes('Firefox/' ) || agent.includes('Brave/') || agent.includes('Edg/' ),
         containsSafari: boolean = agent.includes('Safari/'),
-        containsUnknown: boolean = !containsOther && !containsSafari,
-        macSafari: boolean = navigator.platform.startsWith('Mac') && containsSafari && !containsOther && !containsUnknown && !navigator.maxTouchPoints && navigator.maxTouchPoints < 2;
+        // an iPad can report a Mac platform, but only iOS WebKit supports -webkit-touch-callout
+        macSafari: boolean = navigator.platform.startsWith('Mac') && containsSafari && !containsOther &&
+            !CSS.supports('-webkit-touch-callout', 'none');
     const selectionObj: Selection | null = window.getSelection();
     if (!selectionObj) {
         return;
