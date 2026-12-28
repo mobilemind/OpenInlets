@@ -1,6 +1,6 @@
-// verify iOS UserAgent & then prefix URL with protocol for Microsoft Edge iOS app
-// microsoft-edge-http://URL_WITHOUT_SCHEME or microsoft-edge-https://URL_WITHOUT_SCHEME
+// iOS, iPadOS & visionOS use microsoft-edge-http(s)://URL_WITHOUT_SCHEME
+// macOS uses microsoft-edge:URL
 
-if (/iP(ad|hone)/.test(navigator.userAgent)) {
-    location.href = `microsoft-edge-${location.href}`;
+if (/Mac/.test(navigator.userAgent)) {
+    location.href = `microsoft-edge${CSS.supports('-webkit-touch-callout', 'none') ? '-' : ':'}${location.href}`;
 }

@@ -1,1 +1,1 @@
-javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='microsoft-edge-'+location.href;void'1.0.1'
+javascript:if(/Mac/.test(navigator.userAgent))location.href=%60microsoft-edge$%7BCSS.supports('-webkit-touch-callout','none')?'-':':'%7D$%7Blocation.href%7D%60;void'1.0.2'

@@ -1,1 +1,1 @@
-javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60ddgQuickLink://$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60;void'1.0.1'
+javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=%60ddgQuickLink://$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60;void'1.0.2'

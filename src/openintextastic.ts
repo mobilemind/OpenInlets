@@ -1,4 +1,4 @@
-// verify on an iOS device, then swap in URL protocol of Textastic iOS app
-if (/iP(ad|hone)/.test(navigator.userAgent)) {
+// verify iOS, iPadOS or visionOS, then swap in URL protocol of Textastic iOS app
+if (CSS.supports('-webkit-touch-callout', 'none')) {
     location.href = location.href.replace(/^https?/, 'textastic');
 }

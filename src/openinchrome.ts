@@ -1,8 +1,10 @@
-// verify iOS UserAgent & then prefix URL with protocol for Google Chrome iOS app
-// googlechrome://URL_WITHOUT_SCHEME or googlechromes://URL_WITHOUT_SCHEME
+// iOS, iPadOS & visionOS use googlechrome(s)://URL_WITHOUT_SCHEME
+// macOS uses google-chrome:URL
 
-if (/iP(ad|hone)/.test(navigator.userAgent)) {
+if (/Mac/.test(navigator.userAgent)) {
     type ChromeScheme = 'googlechrome://' | 'googlechromes://';
     const chromeScheme: ChromeScheme = `googlechrome${location.protocol === 'https:' ? 's' : ''}://`;
-    location.href = `${chromeScheme}${location.host}${location.pathname}${location.search}${location.hash}`;
+    location.href = CSS.supports('-webkit-touch-callout', 'none')
+        ? `${chromeScheme}${location.host}${location.pathname}${location.search}${location.hash}`
+        : `google-chrome:${location.href}`;
 }
