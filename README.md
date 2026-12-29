@@ -161,7 +161,7 @@ bookmarklets do nothing there.
 
 ## License
 
-MIT License - <http://opensource.org/licenses/mit-license.php>
+MIT License - <https://opensource.org/licenses/mit-license.php>
 
 ## Source Code Notes
 
@@ -437,7 +437,7 @@ repos I had; doesn't build yet
 
 <!-- Reference links -->
 
-[nodejs]: http://nodejs.org/
+[nodejs]: https://nodejs.org/
 [npm]: https://npmjs.org/
 [kiding-gist 589242021df49eb17be3]: https://gist.github.com/kiding/589242021df49eb17be3/
 "safari-utm-stripper Bookmarklet"
