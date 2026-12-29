@@ -114,9 +114,9 @@ sections and will turn a selection like "printf(3)" into a link like
 result in a streamlined link of `x-man-page://printf` (that implies "1" or the
 first entry found). On iPhone, iPad, and other devices the bookmarklet posts
 an alert that the link can't open Terminal. It's known to open Terminal from
-Safari, Google Chrome, Brave, Firefox, and Orion on macOS. It creates
-formatted links when using Microsoft Edge, Mozilla Firefox, Google Chrome,
-and Safari (Mac, iPhone, & iPad).
+Safari, Google Chrome, Microsoft Edge, Brave, Firefox, and Orion on macOS. It
+creates formatted links when using Microsoft Edge, Mozilla Firefox, Google
+Chrome, and Safari (Mac, iPhone, & iPad).
 
 ### URL-based Setup
 
