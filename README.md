@@ -53,46 +53,43 @@ deLighter above, as a companion bookmarklet that un-highlights the newly
 opened window.) Linklighter works with recent releases of Safari on iPhone,
 iPad, and Mac, and also works with Google Chrome on desktops.
 
-+ __[OpenInBrave] v1.1.3__: Open the current web page in the Brave app on iOS.
++ __[OpenInBrave] v1.1.4__: Open the current web page in the Brave app on iOS.
 
-+ __[OpenInChrome] v1.0.1__: Open the current web page in the Google Chrome app
-on iOS.
++ __[OpenInChrome] v1.0.2__: Open the current web page in the Google Chrome app
+on iOS, iPadOS or macOS.
 
-+ __[OpenInDDG] v1.0.1__: Open the current web page in the DuckDuckGo browser
++ __[OpenInDDG] v1.0.2__: Open the current web page in the DuckDuckGo browser
 app on iOS.
 
-+ __[OpenInEdge] v1.0.1__: Open the current web page in the Microsoft Edge app
-on iOS.
++ __[OpenInEdge] v1.0.2__: Open the current web page in the Microsoft Edge app
+on iOS, iPadOS or macOS.
 
-+ __[OpenInFirefox] v1.6.3__: Open the current web page in the Firefox app for
++ __[OpenInFirefox] v1.6.4__: Open the current web page in the Firefox app for
 iOS.
 
-+ __[OpenInFirefox-Focus] v1.1.3__: Open the current web page in the Firefox
++ __[OpenInFirefox-Focus] v1.1.4__: Open the current web page in the Firefox
 Focus app for iOS.
 
-+ __[OpenInFirefox-Private] v1.1.3__: Open the current web page in private
++ __[OpenInFirefox-Private] v1.1.4__: Open the current web page in private
 mode of the Firefox app for iOS.
 
-+ __[OpenInGoodReader] v1.5.3__: When viewing a PDF in Mobile Safari, open or
-download the same PDF in GoodReader.
++ __[OpenInOpera] v1.0.2__: Open the current web page in the Opera app on iOS.
 
-+ __[OpenInOpera] v1.0.1__: Open the current web page in the Opera app on iOS.
++ __[OpenInOrion] v1.0.2__: Open the current web page in the Orion app on iOS.
 
-+ __[OpenInOrion] v1.0.1__: Open the current web page in the Opera app on iOS.
-
-+ __[OpenInTextastic] v1.1.3__: Open the current web page in the Textastic app
++ __[OpenInTextastic] v1.1.4__: Open the current web page in the Textastic app
 on iOS. Download the server response of the current HTTP URL, save it in the
 root directory of the local (Textastic) file system, and then open it in the
 editor. Handy to view the source code of a web page or download a raw file.
 
-+ __[OpenInWorkingCopy] v1.6.3__: When viewing a BitBucket _or_ Github
++ __[OpenInWorkingCopy] v1.6.4__: When viewing a BitBucket _or_ Github
 repository in Mobile Safari, show the same repo in the Working Copy iOS app
 (cloning the repo locally if necessary).
 
-+ __[OpenURLParam] v1.2.2__: Work-around for blocked navigation from certain
-ad or tracking blockers. If the current URL contains a parameter in the form
-of `url=...` this bookmarklet will parse the `url` parameter and navigate to
-that URL.
++ __[OpenURLParam] v1.2.3__: Work-around for blocked navigation from certain
+ad or tracking blockers. If the current `https` page address has a parameter
+such as `url=`, `destination=` or `redirect=` holding an `https` address, this
+bookmarklet navigates to that address.
 
 + __[UtmStrip] v2.3.3__: Strips off the UTM query string elements of the
 current URL to remove common "urchin" tracking information from youtube, etc.
@@ -101,27 +98,25 @@ to the clipboard. Finally, replaces history & reloads the page. Now works to
 remove host-specific trackers for common online retailers and Google Search.
 _NOTE:_ This bookmarklet also works with Safari and Firefox on macOS.
 
-+ __[unskim] v2.1.2__: Bypass redirect and affiliate link wrappers by
-detecting common URL parameters (like `url=`, `destination=`, `redirect=`,
-etc.) and navigating directly to the target URL. Also handles Safari DNS error
-pages when a redirect service is blocked, extracting the intended destination
-from the error message.
++ __[unskim] v2.2.0__: Bypass redirect and affiliate link wrappers (`url=`,
+`destination=`, etc.) and go straight to the target. On a Mac, click it on the
+skim page; it does nothing elsewhere. On iPhone, long press the link, choose
+__Copy Link__, tap unskim, paste, and tap __OK__.
 
-+ __[x-man] v1.3.2__: Using the selected text in browser, create a
++ __[x-man] v1.3.5__: Using the selected text in browser, create a
 `x-man-page://` link to the corresponding man page and offer to place that
-link on the clipboard. When using Safari on Mac, the bookmarklet will use
-Safari to open the corresponding man page with yellow highlighting in
-Terminal.app using the `x-man-page://` link. __That URL scheme only works__
-__using Safari on macOS__ and the bookmarklet requires that block Pop-ups is
-turned off for the corresponding web site. The bookmarklet recognizes manual
+link on the clipboard. On a Mac, the bookmarklet will also use that link to
+open the corresponding man page with yellow highlighting in Terminal.app.
+__That URL scheme only works on macOS__, and the browser may ask permission to
+open Terminal; choose __Allow__. The bookmarklet recognizes manual
 sections and will turn a selection like "printf(3)" into a link like
 `x-man-page://3/printf`. However a selection of "printf" or "printf(1)" will
 result in a streamlined link of `x-man-page://printf` (that implies "1" or the
-first entry found). The bookmarklet will post an alert if pop-ups are blocked
-or warn when using a browser where the link can't be used to open Terminal.
-So far it's known to open Terminal from Safari 17 and Orion 0.99. It creates
-formatted links when using Microsoft Edge, Mozilla Firefox, Google Chrome,
-and Safari (Mac, iPhone, & iPad).
+first entry found). On iPhone, iPad, and other devices the bookmarklet posts
+an alert that the link can't open Terminal. It's known to open Terminal from
+Safari, Google Chrome, Microsoft Edge, Brave, Firefox, and Orion on macOS. It
+creates formatted links when using Microsoft Edge, Mozilla Firefox, Google
+Chrome, and Safari (Mac, iPhone, & iPad).
 
 ### URL-based Setup
 
@@ -133,27 +128,26 @@ followed link into a bookmark for JavaScript bookmarklet.
 + __Mobile Safari setup link__ -- [Setup IsItAws] v1.3.6
 + __Mobile Safari setup link__ -- [Setup KillStickyHeaders] v2.1.1
 + __Mobile Safari setup link__ -- [Setup Linklighter] v2.1.1
-+ __Mobile Safari setup link__ -- [Setup OpenInBrave] v1.1.3
-+ __Mobile Safari setup link__ -- [Setup OpenInChrome] v1.0.1
-+ __Mobile Safari setup link__ -- [Setup OpenInDDG] v1.0.1
-+ __Mobile Safari setup link__ -- [Setup OpenInEdge] v1.0.1
-+ __Mobile Safari setup link__ -- [Setup OpenInFirefox] v1.6.3
-+ __Mobile Safari setup link__ -- [Setup OpenInFirefox-Focus] v1.1.3
-+ __Mobile Safari setup link__ -- [Setup OpenInFirefox-Private] v1.1.3
-+ __Mobile Safari setup link__ -- [Setup OpenInOpera] v1.0.1
-+ __Mobile Safari setup link__ -- [Setup OpenInOrion] v1.0.1
-+ __Mobile Safari setup link__ -- [Setup OpenInGoodReader] v1.5.3
-+ __Mobile Safari setup link__ -- [Setup OpenInTextastic] v1.1.3
-+ __Mobile Safari setup link__ -- [Setup OpenInWorkingCopy] v1.6.3
-+ __Mobile Safari setup link__ -- [Setup OpenURLParam] v1.2.2
++ __Mobile Safari setup link__ -- [Setup OpenInBrave] v1.1.4
++ __Mobile Safari setup link__ -- [Setup OpenInChrome] v1.0.2
++ __Mobile Safari setup link__ -- [Setup OpenInDDG] v1.0.2
++ __Mobile Safari setup link__ -- [Setup OpenInEdge] v1.0.2
++ __Mobile Safari setup link__ -- [Setup OpenInFirefox] v1.6.4
++ __Mobile Safari setup link__ -- [Setup OpenInFirefox-Focus] v1.1.4
++ __Mobile Safari setup link__ -- [Setup OpenInFirefox-Private] v1.1.4
++ __Mobile Safari setup link__ -- [Setup OpenInOpera] v1.0.2
++ __Mobile Safari setup link__ -- [Setup OpenInOrion] v1.0.2
++ __Mobile Safari setup link__ -- [Setup OpenInTextastic] v1.1.4
++ __Mobile Safari setup link__ -- [Setup OpenInWorkingCopy] v1.6.4
++ __Mobile Safari setup link__ -- [Setup OpenURLParam] v1.2.3
 + __Mobile Safari setup link__ -- [Setup UtmStrip] v2.3.3
-+ __Mobile Safari setup link__ -- [Setup unskim] v2.1.2
-+ __Mobile Safari setup link__ -- [Setup x-man] v1.3.2
++ __Mobile Safari setup link__ -- [Setup unskim] v2.2.0
++ __Mobile Safari setup link__ -- [Setup x-man] v1.3.5
 
 ## Requirements
 
 + Mobile Safari 12.x or higher (last tested with iOS 27, macOS 27 Safari 27)
-+ Corresponding iOS app (_except_ for "delighter", "FYI", "IsItAws",
++ Corresponding app (_except_ for "delighter", "FYI", "IsItAws",
   "Linklighter", "unskim", "UTMStrip", and "x-man" bookmarklets).
 
 ### Notes
@@ -161,9 +155,12 @@ followed link into a bookmark for JavaScript bookmarklet.
 Bookmarklets do _not_ work in Google Chrome, Ghostery and DuckDuckGo _iOS_
 apps due to restrictions of those apps on `javascript:` URL bookmarks.
 
+On macOS, only OpenInChrome and OpenInEdge open their app. The other "OpenIn"
+bookmarklets do nothing there.
+
 ## License
 
-MIT License - <http://opensource.org/licenses/mit-license.php>
+MIT License - <https://opensource.org/licenses/mit-license.php>
 
 ## Source Code Notes
 
@@ -230,19 +227,18 @@ using a URL protocol scheme.
 + __OpenInBrave__ - Uses the `brave://open-url?url=` scheme for the Brave app
   on iOS.
 + __OpenInChrome__ - Uses the `googlechrome://` or `googlechromes://` scheme for
-  the Google Chrome app on iOS.
+  the Google Chrome app on iOS and iPadOS, and `google-chrome:` on macOS.
 + __OpenInDDG__ - Uses the `ddgQuickLink://` scheme for the DuckDuckGo browser
   app on iOS.
 + __OpenInEdge__ - Uses the `microsoft-edge-http://` or `microsoft-edge-https://`
-  scheme for the Google Chrome app on iOS.
+  scheme for the Microsoft Edge app on iOS and iPadOS, and `microsoft-edge:` on
+  macOS.
 + __OpenInFirefox__ _and_ __OpenInFirefox-Private__ - Uses the
   `firefox://open-url?url=` scheme for the Firefox app on iOS. The "Private"
   version appends `&private=true` after the target url for private browsing.
 + __OpenInFirefox-Focus__ - Uses the `firefox-focus://open-url?url=` scheme
   for the Firefox Focus app on iOS, with `&private=true` appended to the
   target url for private browsing.
-+ __OpenInGoodReader__ - Uses the `grhttp://` or `grhttps://` URL protocol
-  scheme for GoodReader. See [GoodReader URL Scheme][GoodReader URL Scheme].
 + __OpenInOpera__ - Uses the `touch-http://` or `touch-https://` scheme for the
   Opera app on iOS.
 + __OpenInOrion__ - Uses the `orion://open-url?url=` scheme for the Orion app
@@ -253,17 +249,18 @@ using a URL protocol scheme.
 + __OpenInWorkingCopy__ - Uses the `working-copy://show?remote=/` ("show")
   URL protocol scheme for Working Copy. See the subheading
   [URL Schemes in Working Copy][Working Copy URL Scheme] for details.
-+ __OpenURLParam__ - Work-around for blocked navigation from certain ad or
-  tracking blockers. If the current URL contains a parameter in the form of
-  `url=...` this bookmarklet will parse the `url` parameter and navigate to
-  that URL.
++ __OpenURLParam__ - Does _not_ use a URL protocol scheme. On an `https` page,
+  takes the first of the `url`, `destination`, `redirect`, `target`, `goto`,
+  `u`, `dest`, `link` or `out` parameters that holds an `https` address and
+  replaces the page with it. A value still encoded after the query string is
+  parsed (`https%3A...`) is decoded once more.
 + __UtmStrip__ -  Strips off the UTM query string elements of the current URL.
   Based on [safari-utm-stripper Bookmarklet][kiding-gist 589242021df49eb17be3].
   NOTE: UtmStrip borrowed heavily from [Firefox Extension Neat URL][Neat URL]
   patterns, and now does much more. There are many site-specific tracking
   elements removed and Google Search URLs are decluttered, too.
 + __x-man__ - Uses the current selection in the browser to create and open a
-  link that uses the `x-man-page://` URL scheme supported by Safari and
+  link that uses the `x-man-page://` URL scheme supported by macOS and
   Terminal.app. There doesn't seem to be any official documentation for this
   scheme which has been around for 20 years. However, you can find
   documentation on GitHub at
@@ -399,22 +396,21 @@ repos I had; doesn't build yet
 [IsItAws]: javascript:location.href='https://isitonaws.com/discover?name='+location.host;void'1.3.6' "IsItAws"
 [KillStickyHeaders]: javascript:Array.from(document.querySelectorAll('body%20%2A')).filter(e=%3E%5B'fixed','sticky'%5D.includes(getComputedStyle(e).position)).forEach(e=%3Ee.remove());void'2.1.1' "KillStickyHeaders"
 [Linklighter]: javascript:'use%20strict';(()=%3E%7Bconst%20t=encodeURIComponent,e=window.getSelection();if(!e)return;const%20n=e.toString(),o=n.length,i=document.URL,s=i.indexOf('%23');let%20r=i,c='',l='',a='';if(e.rangeCount%3E0%26%26n%26%26(document.body.textContent%7C%7C'').split(n).length-1%3E1)%7Bconst%20t=e.getRangeAt(0),n=t.commonAncestorContainer.textContent%7C%7C'',%7BstartOffset:o,endOffset:i%7D=t,s=Math.max(0,o-20);if(l=n.substring(s,o).trim(),s%3E0%26%26'%20'!==n.charAt(s-1))%7Bconst%20t=l.indexOf('%20');t%3E0%26%26(l=l.substring(t+1))%7Dconst%20r=Math.min(n.length,i+20);if(a=n.substring(i,r).trim(),r%3Cn.length%26%26'%20'!==n.charAt(r))%7Bconst%20t=a.lastIndexOf('%20');t%3E0%26%26(a=a.substring(0,t))%7D%7Dif(e.removeAllRanges(),n%26%26''!==n)%7Bs%3E-1%26%26(r=r.substring(0,s));let%20e='';if(l%26%26(e=t(l)+'-,'),80%3Eo)c=n,e+=t(n);else%7Blet%20i=~~(o/2-2);o%3E150?i=48:o%3E100%26%26(i=~~(o/3));let%20s=n.substring(0,i),r=n.slice(o-i);const%20l=s.lastIndexOf('%20');l%3Ei/2%26%26(s=s.substring(0,l));const%20a=r.indexOf('%20');a%3E-1%26%26i/2%3Ea%26%26(r=r.substring(a+1)),c=s+'%E2%80%A6',e+=%60$%7Bt(s)%7D,$%7Bt(r)%7D%60%7Da%26%26(e+=',-'+t(a)),r+='%23:~:text='+e,r=r.replace(/(%250A%7C%250D%7C%2509%7C%2520)+$/,''),r=r.replace(/(%2520)%7B2,%7D/g,'%2520'),r=r.replace(/%23%23+:~:text=/,'%23:~:text=')%7Dif(r!==i%26%26confirm(%60Open%20URL%20with%20highlight%20on%20%22$%7Bc%7D%22%20and%20copy%20URL%20to%20clipboard?%60))%7Bnavigator.clipboard.writeText(r).catch(()=%3E%7Balert('Could%20not%20copy%20to%20clipboard.%20URL%20is%20in%20the%20new%20tab.')%7D);const%20t=window.open(r,'%5Fblank');t?t.opener=null:alert('Popup%20blocked.%20URL%20copied%20to%20clipboard.')%7D%7D)();void'2.1.1' "Linklighter"
-[OpenInBrave]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='brave://open-url?url='+encodeURIComponent(location.href);void'1.1.3' "OpenInBrave"
-[OpenInChrome]: javascript:'use%20strict';if(/iP(ad%7Chone)/.test(navigator.userAgent))%7Bconst%20o=%60googlechrome$%7B'https:'===location.protocol?'s':''%7D://%60;location.href=%60$%7Bo%7D$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60%7Dvoid'1.0.1' "OpenInChrome"
-[OpenInDDG]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60ddgQuickLink://$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60;void'1.0.1' "OpenInDDG"
-[OpenInEdge]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='microsoft-edge-'+location.href;void'1.0.1' "OpenInEdge"
-[OpenInFirefox]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='firefox://open-url?url='+encodeURIComponent(location.href);void'1.6.3' "OpenInFirefox"
-[OpenInFirefox-Focus]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60firefox-focus://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.3' "OpenInFirefox-Focus"
-[OpenInFirefox-Private]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60firefox://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.3' "OpenInFirefox-Private"
-[OpenInOpera]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='touch-'+location.href;void'1.0.1' "OpenInOpera"
-[OpenInOrion]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='orion://open-url?url='+encodeURIComponent(location.href);void'1.0.1' "OpenInOrion"
-[OpenInGoodReader]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent)%26%26/%5C.pdf($%7C%5C?)/.test(location.href))location.href='gr'+location.href;void'1.5.3' "OpenInGoodReader"
-[OpenInTextastic]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=location.href.replace(/%5Ehttps?/,'textastic');void'1.1.3' "OpenInTextastic"
-[OpenInWorkingCopy]: javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent)%26%26('bitbucket.org'===location.host%7C%7C'github.com'===location.host))location.href=%60working-copy://show?remote=$%7BencodeURIComponent(location.href.split('/').slice(0,5).join('/'))%7D.git%60;void'1.6.3' "OpenInWorkingCopy"
-[OpenURLParam]: javascript:'use%20strict';(()=%3E%7Bconst%20t=new%20URL(document.location.href);if('https:'!==t.protocol%7C%7C13%3Et.search.length)return;const%20e=new%20URLSearchParams(t.search),n=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D.filter(t=%3Ee.has(t)).map(t=%3E%7Bconst%20n=e.get(t);return%20n?decodeURIComponent(n):''%7D).find(t=%3Et.match(/%5Ehttps:/));n%26%26window.location.replace(new%20URL(n))%7D)();void'1.2.2' "OpenURLParam"
+[OpenInBrave]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='brave://open-url?url='+encodeURIComponent(location.href);void'1.1.4' "OpenInBrave"
+[OpenInChrome]: javascript:'use%20strict';if(/Mac/.test(navigator.userAgent))%7Bconst%20o=%60googlechrome$%7B'https:'===location.protocol?'s':''%7D://%60;location.href=CSS.supports('-webkit-touch-callout','none')?%60$%7Bo%7D$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60:'google-chrome:'+location.href%7Dvoid'1.0.2' "OpenInChrome"
+[OpenInDDG]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=%60ddgQuickLink://$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60;void'1.0.2' "OpenInDDG"
+[OpenInEdge]: javascript:if(/Mac/.test(navigator.userAgent))location.href=%60microsoft-edge$%7BCSS.supports('-webkit-touch-callout','none')?'-':':'%7D$%7Blocation.href%7D%60;void'1.0.2' "OpenInEdge"
+[OpenInFirefox]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='firefox://open-url?url='+encodeURIComponent(location.href);void'1.6.4' "OpenInFirefox"
+[OpenInFirefox-Focus]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=%60firefox-focus://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.4' "OpenInFirefox-Focus"
+[OpenInFirefox-Private]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=%60firefox://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.4' "OpenInFirefox-Private"
+[OpenInOpera]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='touch-'+location.href;void'1.0.2' "OpenInOpera"
+[OpenInOrion]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='orion://open-url?url='+encodeURIComponent(location.href);void'1.0.2' "OpenInOrion"
+[OpenInTextastic]: javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=location.href.replace(/%5Ehttps?/,'textastic');void'1.1.4' "OpenInTextastic"
+[OpenInWorkingCopy]: javascript:'use%20strict';if(CSS.supports('-webkit-touch-callout','none')%26%26('bitbucket.org'===location.host%7C%7C'github.com'===location.host))%7Bconst%20o=location.pathname.split('/').slice(0,3).join('/');location.href=%60working-copy://show?remote=$%7BencodeURIComponent(location.origin+o)%7D.git%60%7Dvoid'1.6.4' "OpenInWorkingCopy"
+[OpenURLParam]: javascript:'use%20strict';(()=%3E%7Bconst%20t=new%20URL(document.location.href);if('https:'!==t.protocol%7C%7C13%3Et.search.length)return;const%20e=new%20URLSearchParams(t.search),o=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D.map(t=%3Ee.get(t)??'').map(t=%3E/%5Ehttps(%253a%7C:%252f)/i.test(t)?decodeURIComponent(t):t).find(t=%3E/%5Ehttps:/.test(t));o%26%26window.location.replace(new%20URL(o))%7D)();void'1.2.3' "OpenURLParam"
 [UtmStrip]: javascript:'use%20strict';(()=%3E%7Bconst%20t=location.pathname,e=location.search;if(3%3Ee.length%26%26!t.includes('/amp'))return;const%20i=location.hostname,s=new%20URLSearchParams(e),%5F=%5B'assetType','elqTrack','mkt%5Ftok','originalReferer','referrer','terminal%5Fid','trk','trkCampaign','trkInfo','anid','assetid','campaignid','eid','gclid','recipientid','siteid','sib%5Fcuid','sib%5Fsid','%5Fbta%5Ftid','%5Fbta%5Fc','%5F%5Fs','fbclid','hrc','igsh','igshid','refsrc','%5Fgl','gclsrc','gs%5Fl','srsltid','%5Fhsenc','%5Fhsmi','%5F%5Fhsfp','%5F%5Fhssc','%5F%5Fhstc','cm%5Fmmc','cm%5Fre','cm%5Fsp','manual%5Fcm%5Fmmc','%5Fke','%5Fkx','trk%5Fcontact','trk%5Fmsg','trk%5Fmodule','trk%5Fsid','mc%5Fcid','mc%5Feid','iesrc','msclkid','dclid','twclid','ttclid','oly%5Fenc%5Fid','oly%5Fanon%5Fid','epik','vero%5Fid','rdt%5Fcid','ScCid','qclid','tblci','cjevent','ef%5Fid','outbrain%5Fcid'%5D,a=%5B'fb%5F','action%5F','ga%5F','utm%5F','hmb%5F','hsa%5F','mtm%5F','pk%5F','oly%5F','stm%5F'%5D;/%5C.aliexpress%5C.%5Ba-z%5D%7B2,3%7D$/.test(i)?(%5F.push('algo%5Fevid','algo%5Fpvid','btsid','spm','scm','ws%5Fab%5Ftest'),a.push('aff%5F')):/(%7C%5C.)amazon%5C.com$/.test(i)?%5F.push('%5Fencoding','asc%5Fcampaign','asc%5Frefurl','asc%5Fsource','ascsubtag','content-id','crid','cv%5Fct%5Fcx','dib%5Ftag','dib','ie','language','linkCode','linkId','pd%5Frd%5Fi','pd%5Frd%5Fr','pd%5Frd%5Fw','pd%5Frd%5Fwg','pf%5Frd%5Fi','pf%5Frd%5Fm','pf%5Frd%5Fp','pf%5Frd%5Fr','pf%5Frd%5Fs','pf%5Frd%5Ft','pf','psc','qid','ref%5F','sprefix','sr','tag','th'):i.endsWith('.ebay.com')%7C%7C/%5C.ebay%5C.co%5C.%5Ba-z%5D%7B2%7D$/.test(i)?%5F.push('mkevt','mkcid','mkrid','campid','toolid','customid','norover','itm','amdata'):/(%5E%7C%5C.)google%5C.(com%7C%5Ba-z%5D%7B2%7D%7Ccom?%5C.%5Ba-z%5D%7B2%7D)$/.test(i)%26%26t.startsWith('/search')?%5F.push('aqs','ei','gs%5Flp','gs%5Fssp','iflsig','sca%5Fesv','ved','oq','sa','uact','rlz','sxsrf','bih','biw','client','prmd','sclient','source','sourceid','ie','oe'):i.endsWith('.linkedin.com')?%5F.push('li%5Ffat%5Fid','licu','lipi','midSig','midToken','refId'):i.endsWith('.target.com')?%5F.push('afid','clkid','lnm','preselect','tref'):i.endsWith('.temu.com')?(%5F.push('%5Fbg%5Ffs','%5Fp%5Fjump%5Fid','%5Fp%5Frfs','refer%5Fpage%5Fid','refer%5Fpage%5Fname','refer%5Fpage%5Fsn'),a.push('%5Fx%5F')):i.endsWith('.tiktok.com')%7C%7C'tiktok.com'===i?%5F.push('%5Fd','%5Fr','%5Ft','is%5Ffrom%5Fwebapp','preview%5Fpb','share%5Fapp%5Fname','share%5Fitem%5Fid','tt4d%5Ft','timestamp','u%5Fcode','user%5Fid'):/%5C.(twitter%7Cx)%5C.com$/.test(i)%7C%7C/%5E(twitter%7Cx)%5C.com$/.test(i)?%5F.push('cn','ref%5Fsrc','ref%5Furl','s','t'):i.endsWith('.walmart.com')?%5F.push('adsredirect','affiliates%5Fad%5Fid','athcpid','athpgid','athcgid','athmtid','athstid','athznid','athiession','athancid','athposb','athena','campaign%5Fid','wmlspartner','wt%5Fmc'):(/(m%7Cwww)%5C.youtube%5C.com$/.test(i)%7C%7C'youtu.be'===i%7C%7C'www.youtube-nocookie.com'===i)%26%26%5F.push('ac','annotation%5Fid','app','feature','gclid','kw','src%5Fvid');const%20c=new%20Set(%5F.map(t=%3Et.toLowerCase())),r=t=%3E%7Bconst%20e=t.toLowerCase();return%20c.has(e)%7C%7Ca.some(t=%3Ee.startsWith(t))%7C%7C/%5Ecm%5Fmmca%5Cd+$/i.test(t)%7D;for(const%20t%20of%5B...s.keys()%5D)r(t)%26%26s.delete(t);let%20d=s.toString();d=d?'?'+d:'';const%20o=t.replace(/%5C/amp%5C/?$/,''),n=%60$%7Blocation.protocol%7D//$%7Blocation.host%7D$%7Bo%7D$%7Bd%7D$%7Blocation.hash%7D%60;if(confirm('Update%20history%20and%20copy%20cleaned%20URL%20to%20clipboard?')%26%26(navigator.clipboard.writeText(n),e!==d%7C%7Ct!==o))%7Bhistory.replaceState(null,'',n);const%20t=window.open(n,'%5Fself','noreferrer');t%26%26(t.opener=null)%7D%7D)();void'2.3.3' "UtmStrip"
-[unskim]: javascript:'use%20strict';(()=%3E%7Blet%20e=new%20URL(document.location.href);if('safari-resource:/ErrorPage.html'===e.href)%7Bconst%20t=document.querySelector('p.error-message')?.textContent?.match(/Safari%20can%5B'%5Cu2019%5Dt%20open%20the%20page%20%5B%22%5Cu201C%5D(https?:%5B%5E%22%5Cu201D%5D+)%5B%22%5Cu201D%5D/)?.%5B1%5D;t%26%26(e=new%20URL(t))%7Dif(13%3Ee.search.length)return;const%20t=new%20URLSearchParams(e.search),r=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D.filter(e=%3Et.has(e)).map(e=%3E%7Bconst%20r=t.get(e);return%20r?decodeURIComponent(r):''%7D).find(e=%3Ee.match(/%5Ehttps?:/));if(r)%7Bconst%20e=new%20URL(r);if(e.searchParams.size%3E0)%7Bconst%20t=new%20URLSearchParams(e.search);for(const%20e%20of%5B...t.keys()%5D)%7Bconst%20r=e.toLowerCase();(r.startsWith('utm%5F')%7C%7Cr.startsWith('fb%5F')%7C%7C%5B'fbclid','gclid','msclkid','ref','referrer','ttclid','twclid'%5D.includes(r))%26%26t.delete(e)%7De.search=t.toString()%7Dwindow.location.replace(e)%7D%7D)();void'2.1.2' "unskim"
-[x-man]: javascript:'use%20strict';(()=%3E%7Bconst%20i=navigator.userAgent,n=i.includes('Chrome/')%7C%7Ci.includes('Firefox/')%7C%7Ci.includes('Brave/')%7C%7Ci.includes('Edg/'),o=i.includes('Safari/'),t=!n%26%26!o,a=navigator.platform.startsWith('Mac')%26%26o%26%26!n%26%26!t%26%26!navigator.maxTouchPoints%26%262%3Enavigator.maxTouchPoints,e=window.getSelection();if(!e)return;const%20l=e.toString().split('%5Cn')%5B0%5D.trim();let%20r='x-man-page://';const%20c=l.match(/%5E(.%2A?)%5C((%5Cd)%5C)$/);if(r+=c?'1'===c%5B2%5D?c%5B1%5D:%60$%7Bc%5B2%5D%7D/$%7Bc%5B1%5D%7D%60:l,l)%7Bif(confirm(%60Link%20for%20%22$%7Bl%7D%22%20is:%20$%7Br%7D%5Cn%5CnCopy%20to%20clipboard?%60))%7Blet%20i='';if(navigator.clipboard?navigator.clipboard.writeText(r):(i=%60Unable%20to%20copy%20%22$%7Br%7D%22%20to%20clipboard.%60,r=''),a%26%26''!==r)%7Blet%20n=null;try%7Bn=window.open(r),n%26%26(n.opener=null)%7Dcatch(n)%7Bi=%60Popup%20window%20blocked.%20Clipboard%20contains%20%22$%7Br%7D%22%60%7Dfinally%7Bwindow.focus(),null!==n%26%26setTimeout(()=%3E%7Bn%26%26n.close()%7D,3333)%7D%7Delse''!==r%26%26(i=%60Unable%20to%20open%20new%20link%20with%20Terminal.%20Clipboard%20contains%20%22$%7Br%7D%22%60);''!==i%26%26alert(i)%7De.empty()%7D%7D)();void'1.3.2' "x-man"
+[unskim]: javascript:'use%20strict';(()=%3E%7Bconst%20t=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D,e=e=%3E%7Bconst%20r=new%20URLSearchParams(e.trim().replace(/%23.%2A/,'').replace(/%5E%5B%5E?%5D%2A%5C??/,'')),i=t.map(t=%3Er.get(t)??'').map(t=%3E/%5Ehttps?(%253a%7C:%252f)/i.test(t)?decodeURIComponent(t):t).find(t=%3E/%5Ehttps?:/i.test(t));if(i)%7Bconst%20t=new%20URL(i);t.search=t.search.slice(1).split('%26').filter(t=%3E!/%5E(utm%5F%7Cfb%5F%7C(fbclid%7Cgclid%7Cmsclkid%7Cref%7Creferrer%7Cttclid%7Ctwclid)(=%7C$))/i.test(t)).join('%26'),window.location.replace(t)%7Dreturn!!i%7D;let%20r=document.location.href;r.startsWith('safari-resource:')%26%26(r=document.querySelector('p.error-message')?.textContent?.match(/%5B%22%5Cu201C%5D(%5B%5E%22%5Cu201D%5D%2A%5C?%5B%5E%22%5Cu201D%5D%2A)%5B%22%5Cu201D%5D/)?.%5B1%5D??''),!e(r)%26%26CSS.supports('-webkit-touch-callout','none')%26%26e(window.prompt('unskim:%20paste%20the%20link','')??'')%7D)();void'2.2.0' "unskim"
+[x-man]: javascript:'use%20strict';(()=%3E%7Bconst%20t=navigator.platform.startsWith('Mac')%26%26!CSS.supports('-webkit-touch-callout','none'),o=window.getSelection();if(!o)return;const%20i=o.toString().split('%5Cn')%5B0%5D.trim();let%20n='x-man-page://';const%20a=i.match(/%5E(.%2A?)%5C((%5Cd)%5C)$/);if(n+=a?'1'===a%5B2%5D?a%5B1%5D:%60$%7Ba%5B2%5D%7D/$%7Ba%5B1%5D%7D%60:i,i)%7Bif(confirm(%60Link%20for%20%22$%7Bi%7D%22%20is:%20$%7Bn%7D%5Cn%5CnCopy%20to%20clipboard?%60))%7Blet%20o='';navigator.clipboard?navigator.clipboard.writeText(n):(o=%60Unable%20to%20copy%20%22$%7Bn%7D%22%20to%20clipboard.%60,n=''),t%26%26''!==n?location.href=encodeURI(n):''!==n%26%26(o=%60Unable%20to%20open%20new%20link%20with%20Terminal.%20Clipboard%20contains%20%22$%7Bn%7D%22%60),''!==o%26%26alert(o)%7Do.empty()%7D%7D)();void'1.3.5' "x-man"
 
 <!--- Setup links -->
 
@@ -423,26 +419,25 @@ repos I had; doesn't build yet
 [Setup IsItAws]: https://mobilemind.github.io/OpenInlets/x/#javascript:location.href='https://isitonaws.com/discover?name='+location.host;void'1.3.6' "Setup IsItAws"
 [Setup KillStickyHeaders]: https://mobilemind.github.io/OpenInlets/x/#javascript:Array.from(document.querySelectorAll('body%20%2A')).filter(e=%3E%5B'fixed','sticky'%5D.includes(getComputedStyle(e).position)).forEach(e=%3Ee.remove());void'2.1.1' "Setup KillStickyHeaders"
 [Setup Linklighter]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Bconst%20t=encodeURIComponent,e=window.getSelection();if(!e)return;const%20n=e.toString(),o=n.length,i=document.URL,s=i.indexOf('%23');let%20r=i,c='',l='',a='';if(e.rangeCount%3E0%26%26n%26%26(document.body.textContent%7C%7C'').split(n).length-1%3E1)%7Bconst%20t=e.getRangeAt(0),n=t.commonAncestorContainer.textContent%7C%7C'',%7BstartOffset:o,endOffset:i%7D=t,s=Math.max(0,o-20);if(l=n.substring(s,o).trim(),s%3E0%26%26'%20'!==n.charAt(s-1))%7Bconst%20t=l.indexOf('%20');t%3E0%26%26(l=l.substring(t+1))%7Dconst%20r=Math.min(n.length,i+20);if(a=n.substring(i,r).trim(),r%3Cn.length%26%26'%20'!==n.charAt(r))%7Bconst%20t=a.lastIndexOf('%20');t%3E0%26%26(a=a.substring(0,t))%7D%7Dif(e.removeAllRanges(),n%26%26''!==n)%7Bs%3E-1%26%26(r=r.substring(0,s));let%20e='';if(l%26%26(e=t(l)+'-,'),80%3Eo)c=n,e+=t(n);else%7Blet%20i=~~(o/2-2);o%3E150?i=48:o%3E100%26%26(i=~~(o/3));let%20s=n.substring(0,i),r=n.slice(o-i);const%20l=s.lastIndexOf('%20');l%3Ei/2%26%26(s=s.substring(0,l));const%20a=r.indexOf('%20');a%3E-1%26%26i/2%3Ea%26%26(r=r.substring(a+1)),c=s+'%E2%80%A6',e+=%60$%7Bt(s)%7D,$%7Bt(r)%7D%60%7Da%26%26(e+=',-'+t(a)),r+='%23:~:text='+e,r=r.replace(/(%250A%7C%250D%7C%2509%7C%2520)+$/,''),r=r.replace(/(%2520)%7B2,%7D/g,'%2520'),r=r.replace(/%23%23+:~:text=/,'%23:~:text=')%7Dif(r!==i%26%26confirm(%60Open%20URL%20with%20highlight%20on%20%22$%7Bc%7D%22%20and%20copy%20URL%20to%20clipboard?%60))%7Bnavigator.clipboard.writeText(r).catch(()=%3E%7Balert('Could%20not%20copy%20to%20clipboard.%20URL%20is%20in%20the%20new%20tab.')%7D);const%20t=window.open(r,'%5Fblank');t?t.opener=null:alert('Popup%20blocked.%20URL%20copied%20to%20clipboard.')%7D%7D)();void'2.1.1' "Setup Linklighter"
-[Setup OpenInBrave]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='brave://open-url?url='+encodeURIComponent(location.href);void'1.1.3' "Setup OpenInBrave"
-[Setup OpenInChrome]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';if(/iP(ad%7Chone)/.test(navigator.userAgent))%7Bconst%20o=%60googlechrome$%7B'https:'===location.protocol?'s':''%7D://%60;location.href=%60$%7Bo%7D$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60%7Dvoid'1.0.1' "Setup OpenInChrome"
-[Setup OpenInDDG]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60ddgQuickLink://$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60;void'1.0.1' "Setup OpenInDDG"
-[Setup OpenInEdge]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='microsoft-edge-'+location.href;void'1.0.1' "Setup OpenInEdge"
-[Setup OpenInFirefox]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='firefox://open-url?url='+encodeURIComponent(location.href);void'1.6.3' "Setup OpenInFirefox"
-[Setup OpenInFirefox-Focus]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60firefox-focus://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.3' "Setup OpenInFirefox-Focus"
-[Setup OpenInFirefox-Private]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=%60firefox://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.3' "Setup OpenInFirefox-Private"
-[Setup OpenInGoodReader]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent)%26%26/%5C.pdf($%7C%5C?)/.test(location.href))location.href='gr'+location.href;void'1.5.3' "Setup OpenInGoodReader"
-[Setup OpenInOpera]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='touch-'+location.href;void'1.0.1' "Setup OpenInOpera"
-[Setup OpenInOrion]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='orion://open-url?url='+encodeURIComponent(location.href);void'1.0.1' "Setup OpenInOrion"
-[Setup OpenInTextastic]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href=location.href.replace(/%5Ehttps?/,'textastic');void'1.1.3' "Setup OpenInTextastic"
-[Setup OpenInWorkingCopy]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent)%26%26('bitbucket.org'===location.host%7C%7C'github.com'===location.host))location.href=%60working-copy://show?remote=$%7BencodeURIComponent(location.href.split('/').slice(0,5).join('/'))%7D.git%60;void'1.6.3' "Setup OpenInWorkingCopy"
-[Setup OpenURLParam]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Bconst%20t=new%20URL(document.location.href);if('https:'!==t.protocol%7C%7C13%3Et.search.length)return;const%20e=new%20URLSearchParams(t.search),n=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D.filter(t=%3Ee.has(t)).map(t=%3E%7Bconst%20n=e.get(t);return%20n?decodeURIComponent(n):''%7D).find(t=%3Et.match(/%5Ehttps:/));n%26%26window.location.replace(new%20URL(n))%7D)();void'1.2.2' "Setup OpenURLParam"
+[Setup OpenInBrave]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='brave://open-url?url='+encodeURIComponent(location.href);void'1.1.4' "Setup OpenInBrave"
+[Setup OpenInChrome]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';if(/Mac/.test(navigator.userAgent))%7Bconst%20o=%60googlechrome$%7B'https:'===location.protocol?'s':''%7D://%60;location.href=CSS.supports('-webkit-touch-callout','none')?%60$%7Bo%7D$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60:'google-chrome:'+location.href%7Dvoid'1.0.2' "Setup OpenInChrome"
+[Setup OpenInDDG]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=%60ddgQuickLink://$%7Blocation.host%7D$%7Blocation.pathname%7D$%7Blocation.search%7D$%7Blocation.hash%7D%60;void'1.0.2' "Setup OpenInDDG"
+[Setup OpenInEdge]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(/Mac/.test(navigator.userAgent))location.href=%60microsoft-edge$%7BCSS.supports('-webkit-touch-callout','none')?'-':':'%7D$%7Blocation.href%7D%60;void'1.0.2' "Setup OpenInEdge"
+[Setup OpenInFirefox]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='firefox://open-url?url='+encodeURIComponent(location.href);void'1.6.4' "Setup OpenInFirefox"
+[Setup OpenInFirefox-Focus]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=%60firefox-focus://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.4' "Setup OpenInFirefox-Focus"
+[Setup OpenInFirefox-Private]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=%60firefox://open-url?url=$%7BencodeURIComponent(location.href)%7D%26private=true%60;void'1.1.4' "Setup OpenInFirefox-Private"
+[Setup OpenInOpera]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='touch-'+location.href;void'1.0.2' "Setup OpenInOpera"
+[Setup OpenInOrion]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='orion://open-url?url='+encodeURIComponent(location.href);void'1.0.2' "Setup OpenInOrion"
+[Setup OpenInTextastic]: https://mobilemind.github.io/OpenInlets/x/#javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href=location.href.replace(/%5Ehttps?/,'textastic');void'1.1.4' "Setup OpenInTextastic"
+[Setup OpenInWorkingCopy]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';if(CSS.supports('-webkit-touch-callout','none')%26%26('bitbucket.org'===location.host%7C%7C'github.com'===location.host))%7Bconst%20o=location.pathname.split('/').slice(0,3).join('/');location.href=%60working-copy://show?remote=$%7BencodeURIComponent(location.origin+o)%7D.git%60%7Dvoid'1.6.4' "Setup OpenInWorkingCopy"
+[Setup OpenURLParam]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Bconst%20t=new%20URL(document.location.href);if('https:'!==t.protocol%7C%7C13%3Et.search.length)return;const%20e=new%20URLSearchParams(t.search),o=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D.map(t=%3Ee.get(t)??'').map(t=%3E/%5Ehttps(%253a%7C:%252f)/i.test(t)?decodeURIComponent(t):t).find(t=%3E/%5Ehttps:/.test(t));o%26%26window.location.replace(new%20URL(o))%7D)();void'1.2.3' "Setup OpenURLParam"
 [Setup UtmStrip]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Bconst%20t=location.pathname,e=location.search;if(3%3Ee.length%26%26!t.includes('/amp'))return;const%20i=location.hostname,s=new%20URLSearchParams(e),%5F=%5B'assetType','elqTrack','mkt%5Ftok','originalReferer','referrer','terminal%5Fid','trk','trkCampaign','trkInfo','anid','assetid','campaignid','eid','gclid','recipientid','siteid','sib%5Fcuid','sib%5Fsid','%5Fbta%5Ftid','%5Fbta%5Fc','%5F%5Fs','fbclid','hrc','igsh','igshid','refsrc','%5Fgl','gclsrc','gs%5Fl','srsltid','%5Fhsenc','%5Fhsmi','%5F%5Fhsfp','%5F%5Fhssc','%5F%5Fhstc','cm%5Fmmc','cm%5Fre','cm%5Fsp','manual%5Fcm%5Fmmc','%5Fke','%5Fkx','trk%5Fcontact','trk%5Fmsg','trk%5Fmodule','trk%5Fsid','mc%5Fcid','mc%5Feid','iesrc','msclkid','dclid','twclid','ttclid','oly%5Fenc%5Fid','oly%5Fanon%5Fid','epik','vero%5Fid','rdt%5Fcid','ScCid','qclid','tblci','cjevent','ef%5Fid','outbrain%5Fcid'%5D,a=%5B'fb%5F','action%5F','ga%5F','utm%5F','hmb%5F','hsa%5F','mtm%5F','pk%5F','oly%5F','stm%5F'%5D;/%5C.aliexpress%5C.%5Ba-z%5D%7B2,3%7D$/.test(i)?(%5F.push('algo%5Fevid','algo%5Fpvid','btsid','spm','scm','ws%5Fab%5Ftest'),a.push('aff%5F')):/(%7C%5C.)amazon%5C.com$/.test(i)?%5F.push('%5Fencoding','asc%5Fcampaign','asc%5Frefurl','asc%5Fsource','ascsubtag','content-id','crid','cv%5Fct%5Fcx','dib%5Ftag','dib','ie','language','linkCode','linkId','pd%5Frd%5Fi','pd%5Frd%5Fr','pd%5Frd%5Fw','pd%5Frd%5Fwg','pf%5Frd%5Fi','pf%5Frd%5Fm','pf%5Frd%5Fp','pf%5Frd%5Fr','pf%5Frd%5Fs','pf%5Frd%5Ft','pf','psc','qid','ref%5F','sprefix','sr','tag','th'):i.endsWith('.ebay.com')%7C%7C/%5C.ebay%5C.co%5C.%5Ba-z%5D%7B2%7D$/.test(i)?%5F.push('mkevt','mkcid','mkrid','campid','toolid','customid','norover','itm','amdata'):/(%5E%7C%5C.)google%5C.(com%7C%5Ba-z%5D%7B2%7D%7Ccom?%5C.%5Ba-z%5D%7B2%7D)$/.test(i)%26%26t.startsWith('/search')?%5F.push('aqs','ei','gs%5Flp','gs%5Fssp','iflsig','sca%5Fesv','ved','oq','sa','uact','rlz','sxsrf','bih','biw','client','prmd','sclient','source','sourceid','ie','oe'):i.endsWith('.linkedin.com')?%5F.push('li%5Ffat%5Fid','licu','lipi','midSig','midToken','refId'):i.endsWith('.target.com')?%5F.push('afid','clkid','lnm','preselect','tref'):i.endsWith('.temu.com')?(%5F.push('%5Fbg%5Ffs','%5Fp%5Fjump%5Fid','%5Fp%5Frfs','refer%5Fpage%5Fid','refer%5Fpage%5Fname','refer%5Fpage%5Fsn'),a.push('%5Fx%5F')):i.endsWith('.tiktok.com')%7C%7C'tiktok.com'===i?%5F.push('%5Fd','%5Fr','%5Ft','is%5Ffrom%5Fwebapp','preview%5Fpb','share%5Fapp%5Fname','share%5Fitem%5Fid','tt4d%5Ft','timestamp','u%5Fcode','user%5Fid'):/%5C.(twitter%7Cx)%5C.com$/.test(i)%7C%7C/%5E(twitter%7Cx)%5C.com$/.test(i)?%5F.push('cn','ref%5Fsrc','ref%5Furl','s','t'):i.endsWith('.walmart.com')?%5F.push('adsredirect','affiliates%5Fad%5Fid','athcpid','athpgid','athcgid','athmtid','athstid','athznid','athiession','athancid','athposb','athena','campaign%5Fid','wmlspartner','wt%5Fmc'):(/(m%7Cwww)%5C.youtube%5C.com$/.test(i)%7C%7C'youtu.be'===i%7C%7C'www.youtube-nocookie.com'===i)%26%26%5F.push('ac','annotation%5Fid','app','feature','gclid','kw','src%5Fvid');const%20c=new%20Set(%5F.map(t=%3Et.toLowerCase())),r=t=%3E%7Bconst%20e=t.toLowerCase();return%20c.has(e)%7C%7Ca.some(t=%3Ee.startsWith(t))%7C%7C/%5Ecm%5Fmmca%5Cd+$/i.test(t)%7D;for(const%20t%20of%5B...s.keys()%5D)r(t)%26%26s.delete(t);let%20d=s.toString();d=d?'?'+d:'';const%20o=t.replace(/%5C/amp%5C/?$/,''),n=%60$%7Blocation.protocol%7D//$%7Blocation.host%7D$%7Bo%7D$%7Bd%7D$%7Blocation.hash%7D%60;if(confirm('Update%20history%20and%20copy%20cleaned%20URL%20to%20clipboard?')%26%26(navigator.clipboard.writeText(n),e!==d%7C%7Ct!==o))%7Bhistory.replaceState(null,'',n);const%20t=window.open(n,'%5Fself','noreferrer');t%26%26(t.opener=null)%7D%7D)();void'2.3.3' "Setup UtmStrip"
-[Setup unskim]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Blet%20e=new%20URL(document.location.href);if('safari-resource:/ErrorPage.html'===e.href)%7Bconst%20t=document.querySelector('p.error-message')?.textContent?.match(/Safari%20can%5B'%5Cu2019%5Dt%20open%20the%20page%20%5B%22%5Cu201C%5D(https?:%5B%5E%22%5Cu201D%5D+)%5B%22%5Cu201D%5D/)?.%5B1%5D;t%26%26(e=new%20URL(t))%7Dif(13%3Ee.search.length)return;const%20t=new%20URLSearchParams(e.search),r=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D.filter(e=%3Et.has(e)).map(e=%3E%7Bconst%20r=t.get(e);return%20r?decodeURIComponent(r):''%7D).find(e=%3Ee.match(/%5Ehttps?:/));if(r)%7Bconst%20e=new%20URL(r);if(e.searchParams.size%3E0)%7Bconst%20t=new%20URLSearchParams(e.search);for(const%20e%20of%5B...t.keys()%5D)%7Bconst%20r=e.toLowerCase();(r.startsWith('utm%5F')%7C%7Cr.startsWith('fb%5F')%7C%7C%5B'fbclid','gclid','msclkid','ref','referrer','ttclid','twclid'%5D.includes(r))%26%26t.delete(e)%7De.search=t.toString()%7Dwindow.location.replace(e)%7D%7D)();void'2.1.2' "Setup unskim"
-[Setup x-man]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Bconst%20i=navigator.userAgent,n=i.includes('Chrome/')%7C%7Ci.includes('Firefox/')%7C%7Ci.includes('Brave/')%7C%7Ci.includes('Edg/'),o=i.includes('Safari/'),t=!n%26%26!o,a=navigator.platform.startsWith('Mac')%26%26o%26%26!n%26%26!t%26%26!navigator.maxTouchPoints%26%262%3Enavigator.maxTouchPoints,e=window.getSelection();if(!e)return;const%20l=e.toString().split('%5Cn')%5B0%5D.trim();let%20r='x-man-page://';const%20c=l.match(/%5E(.%2A?)%5C((%5Cd)%5C)$/);if(r+=c?'1'===c%5B2%5D?c%5B1%5D:%60$%7Bc%5B2%5D%7D/$%7Bc%5B1%5D%7D%60:l,l)%7Bif(confirm(%60Link%20for%20%22$%7Bl%7D%22%20is:%20$%7Br%7D%5Cn%5CnCopy%20to%20clipboard?%60))%7Blet%20i='';if(navigator.clipboard?navigator.clipboard.writeText(r):(i=%60Unable%20to%20copy%20%22$%7Br%7D%22%20to%20clipboard.%60,r=''),a%26%26''!==r)%7Blet%20n=null;try%7Bn=window.open(r),n%26%26(n.opener=null)%7Dcatch(n)%7Bi=%60Popup%20window%20blocked.%20Clipboard%20contains%20%22$%7Br%7D%22%60%7Dfinally%7Bwindow.focus(),null!==n%26%26setTimeout(()=%3E%7Bn%26%26n.close()%7D,3333)%7D%7Delse''!==r%26%26(i=%60Unable%20to%20open%20new%20link%20with%20Terminal.%20Clipboard%20contains%20%22$%7Br%7D%22%60);''!==i%26%26alert(i)%7De.empty()%7D%7D)();void'1.3.2' "Setup x-man"
+[Setup unskim]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Bconst%20t=%5B'url','destination','redirect','target','goto','u','dest','link','out'%5D,e=e=%3E%7Bconst%20r=new%20URLSearchParams(e.trim().replace(/%23.%2A/,'').replace(/%5E%5B%5E?%5D%2A%5C??/,'')),i=t.map(t=%3Er.get(t)??'').map(t=%3E/%5Ehttps?(%253a%7C:%252f)/i.test(t)?decodeURIComponent(t):t).find(t=%3E/%5Ehttps?:/i.test(t));if(i)%7Bconst%20t=new%20URL(i);t.search=t.search.slice(1).split('%26').filter(t=%3E!/%5E(utm%5F%7Cfb%5F%7C(fbclid%7Cgclid%7Cmsclkid%7Cref%7Creferrer%7Cttclid%7Ctwclid)(=%7C$))/i.test(t)).join('%26'),window.location.replace(t)%7Dreturn!!i%7D;let%20r=document.location.href;r.startsWith('safari-resource:')%26%26(r=document.querySelector('p.error-message')?.textContent?.match(/%5B%22%5Cu201C%5D(%5B%5E%22%5Cu201D%5D%2A%5C?%5B%5E%22%5Cu201D%5D%2A)%5B%22%5Cu201D%5D/)?.%5B1%5D??''),!e(r)%26%26CSS.supports('-webkit-touch-callout','none')%26%26e(window.prompt('unskim:%20paste%20the%20link','')??'')%7D)();void'2.2.0' "Setup unskim"
+[Setup x-man]: https://mobilemind.github.io/OpenInlets/x/#javascript:'use%20strict';(()=%3E%7Bconst%20t=navigator.platform.startsWith('Mac')%26%26!CSS.supports('-webkit-touch-callout','none'),o=window.getSelection();if(!o)return;const%20i=o.toString().split('%5Cn')%5B0%5D.trim();let%20n='x-man-page://';const%20a=i.match(/%5E(.%2A?)%5C((%5Cd)%5C)$/);if(n+=a?'1'===a%5B2%5D?a%5B1%5D:%60$%7Ba%5B2%5D%7D/$%7Ba%5B1%5D%7D%60:i,i)%7Bif(confirm(%60Link%20for%20%22$%7Bi%7D%22%20is:%20$%7Bn%7D%5Cn%5CnCopy%20to%20clipboard?%60))%7Blet%20o='';navigator.clipboard?navigator.clipboard.writeText(n):(o=%60Unable%20to%20copy%20%22$%7Bn%7D%22%20to%20clipboard.%60,n=''),t%26%26''!==n?location.href=encodeURI(n):''!==n%26%26(o=%60Unable%20to%20open%20new%20link%20with%20Terminal.%20Clipboard%20contains%20%22$%7Bn%7D%22%60),''!==o%26%26alert(o)%7Do.empty()%7D%7D)();void'1.3.5' "Setup x-man"
 
 <!-- Reference links -->
 
-[nodejs]: http://nodejs.org/
+[nodejs]: https://nodejs.org/
 [npm]: https://npmjs.org/
 [kiding-gist 589242021df49eb17be3]: https://gist.github.com/kiding/589242021df49eb17be3/
 "safari-utm-stripper Bookmarklet"
@@ -450,9 +445,7 @@ repos I had; doesn't build yet
 [IsItOnAWS Blog Post]: https://aws.amazon.com/blogs/aws/is-it-on-aws-domain-identification-using-aws-lambda/
 [Kill sticky headers]: https://alisdair.mcdiarmid.org/kill-sticky-headers/
 [Neat URL]: https://github.com/Smile4ever/Neat-URL/
-[OpenInlets page]: http://mobilemind.github.io/OpenInlets/
-[GoodReader URL Scheme]: http://www.goodreader.com/gr-man-howto.html#ghttp
-"GoodReader:How do I save a file from Safari to GoodReader?"
+[OpenInlets page]: https://mobilemind.github.io/OpenInlets/
 [Textastic x-callback-url API]: https://www.textasticapp.com/v10/manual/integration_other_apps/x-callback-url.html#download-using-the-textastic-scheme
 "Download using the textastic:// scheme"
 [Text fragments]: https://developer.mozilla.org/en-US/docs/Web/Text_fragments

@@ -1,5 +1,5 @@
 // x-man - based on selected text in browser, offer to send to the clipboard
-// the corresponding "x-man-page://" link. If using Safari on the Mac, also
+// the corresponding "x-man-page://" link. If using a browser on the Mac, also
 // try to open the corresponding yellow highlighted man page in Terminal.
 
 /*eslint max-depth: ["error", 5]*/
@@ -7,11 +7,8 @@
 /* eslint no-console: 0 */
 /* Cspell: ignore xman */
 (() => {
-    const agent: string = navigator.userAgent,
-        containsOther: boolean = agent.includes('Chrome/') || agent.includes('Firefox/' ) || agent.includes('Brave/') || agent.includes('Edg/' ),
-        containsSafari: boolean = agent.includes('Safari/'),
-        containsUnknown: boolean = !containsOther && !containsSafari,
-        macSafari: boolean = navigator.platform.startsWith('Mac') && containsSafari && !containsOther && !containsUnknown && !navigator.maxTouchPoints && navigator.maxTouchPoints < 2;
+    // an iPad can report a Mac platform, but only iOS WebKit supports -webkit-touch-callout
+    const onMac: boolean = navigator.platform.startsWith('Mac') && !CSS.supports('-webkit-touch-callout', 'none');
     const selectionObj: Selection | null = window.getSelection();
     if (!selectionObj) {
         return;
@@ -36,28 +33,9 @@
               alertMsg = `Unable to copy "${xman}" to clipboard.`;
               xman = '';
             }
-            if (macSafari && xman !== '') {
-                let newWin: Window | null = null;
-                try {
-                  newWin = window.open(xman);
-                  if (newWin) {
-                    newWin.opener = null;
-                  }
-                } catch (e) {
-                  alertMsg = `Popup window blocked. Clipboard contains "${xman}"`;
-                  if (e instanceof Error) {
-                    console.error(e.name, e.message);
-                  }
-                } finally {
-                  window.focus();
-                  if (newWin !== null) {
-                    setTimeout(() => {
-                      if (newWin) {
-                        newWin.close();
-                      }
-                    }, 3333);
-                  }
-                }
+            if (onMac && xman !== '') {
+                // navigate in place: a new tab can hide the browser's permission prompt
+                location.href = encodeURI(xman);
             } else if (xman !== '') {
               alertMsg = `Unable to open new link with Terminal. Clipboard contains "${xman}"`;
             }

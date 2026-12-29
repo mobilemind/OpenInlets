@@ -1,5 +1,5 @@
-// verify iOS UserAgent & then prefix URL with protocol for DuckDuckGo Browser
+// verify iOS, iPadOS or visionOS & then prefix URL with protocol for DuckDuckGo Browser
 
-if (/iP(ad|hone)/.test(navigator.userAgent)) {
+if (CSS.supports('-webkit-touch-callout', 'none')) {
         location.href = `ddgQuickLink://${location.host}${location.pathname}${location.search}${location.hash}`;
 }

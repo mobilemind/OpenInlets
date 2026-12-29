@@ -1,1 +1,1 @@
-javascript:if(/iP(ad%7Chone)/.test(navigator.userAgent))location.href='brave://open-url?url='+encodeURIComponent(location.href);void'1.1.3'
+javascript:if(CSS.supports('-webkit-touch-callout','none'))location.href='brave://open-url?url='+encodeURIComponent(location.href);void'1.1.4'
