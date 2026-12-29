@@ -35,7 +35,7 @@
             }
             if (onMac && xman !== '') {
                 // navigate in place: a new tab can hide the browser's permission prompt
-                location.href = xman;
+                location.href = encodeURI(xman);
             } else if (xman !== '') {
               alertMsg = `Unable to open new link with Terminal. Clipboard contains "${xman}"`;
             }
