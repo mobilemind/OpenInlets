@@ -15,12 +15,10 @@
 
     // find 1st param key match that's a valid looking URL, starting w/ 'https:'
     const urlCandidate: string | undefined = urlKey
-        .filter((param: string) => origParams.has(param))
-        .map((param: string) => {
-            const value: string | null = origParams.get(param);
-            return value ? decodeURIComponent(value) : '';
-        })
-        .find((url: string) => url.match(/^https:/));
+        .map((param: string) => origParams.get(param) ?? '')
+        // decode again only if the "://" is still encoded, so "%" and "%26" survive
+        .map((value: string) => /^https(%3a|:%2f)/i.test(value) ? decodeURIComponent(value) : value)
+        .find((value: string) => /^https:/.test(value));
 
     // navigate to new URL if found
     if (urlCandidate) {
